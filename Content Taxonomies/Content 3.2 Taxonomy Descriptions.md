@@ -17,43 +17,43 @@ The descriptions serve two audiences:
 
 ## Table of Contents
 
-- Attractions
-- Automotive
-- Books and Literature
-- Business and Finance
-- Careers
-- Crime
-- Disasters
-- Educaton
-- Entertainment
-- Events
-- Family and Relationships
-- Fine Art
-- Food & Drink
-- Genres
-- Healthy Living
-- Hobbies & Interests
-- Holidays
-- Home & Garden
-- Law
-- Medical Health
-- Entertainment
-- Personal Celebrations & Life Events
-- Personal Finance
-- Pets
-- Politics
-- Pop Culture
-- Real Estate
-- Religion & Spirituality
-- Science
-- Sensitive Topics
-- Shopping
-- Sports
-- Style & Fashion
-- Technology & Computing
-- Travel
-- Video Gaming
-- War and Conflicts
+- [Attractions](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#attractions)
+- [Automotive](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#automotive)
+- [Books and Literature](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#books-and-literature)
+- [Business and Finance](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#business-and-finance)
+- [Careers](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#careers)
+- [Crime](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#crime)
+- [Disasters](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#disasters)
+- [Education](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#education)
+- [Entertainment](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#entertainment)
+- [Events](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#events)
+- [Family and Relationships](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#family-and-relationships)
+- [Fine Art](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#fine-art)
+- [Food & Drink](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#food--drink)
+- [Genres](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#genres)
+- [Healthy Living](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#healthy-living)
+- [Hobbies & Interests](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#hobbies--interests)
+- [Holidays](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#holidays)
+- [Home & Garden](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#home--garden)
+- [Law](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#law)
+- [Medical Health](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#medical-health)
+- [Music](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#music-sub-category-under-enterainment)
+- [Personal Celebrations & Life Events](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#personal-celebrations--life-events)
+- [Personal Finance](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#personal-finance)
+- [Pets](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#pets)
+- [Politics](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#politics)
+- [Pop Culture](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#pop-culture)
+- [Real Estate](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#real-estate)
+- [Religion & Spirituality](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#religion--spirituality)
+- [Science](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#science)
+- [Sensitive Topics](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#sensitive-topics)
+- [Shopping](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#shopping)
+- [Sports](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#sports)
+- [Style & Fashion](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#style--fashion)
+- [Technology & Computing](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#technology--computing)
+- [Travel](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#travel)
+- [Video Gaming](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#video-gaming)
+- [War and Conflicts](https://github.com/InteractiveAdvertisingBureau/Taxonomies/blob/katieshell-patch-3/Content%20Taxonomies/Content%203.2%20Taxonomy%20Descriptions.md#war-and-conflict)
 
 
 ## Attractions
@@ -1289,9 +1289,9 @@ The descriptions serve two audiences:
 
 “The article discusses election fundraising and policy positions.” **LLM 5**
 
-## Pop Culture (Celebrities and Pop Culture)
+## Pop Culture
 
-|Pop Culture (Celebrities and Pop Culture)|
+|Pop Culture|
 |---|
 |Celebrity relationships|
 |Celebrity families|
@@ -1667,9 +1667,9 @@ An article containing graphic first-person descriptions of a violent assault. **
 
 “The story covers the game, player stats, and league standings.” **LLM 5**
 
-## Style & Fashion (Style, Fashion and Beauty)
+## Style & Fashion
 
-|Style & Fashion (Style, Fashion and Beauty)|
+|Style & Fashion|
 |---|
 |Beauty|
 |Hair Care|
