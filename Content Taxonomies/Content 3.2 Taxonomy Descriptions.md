@@ -1415,13 +1415,13 @@ The descriptions serve two audiences:
 
 ### EXAMPLES
 
-"Catholisism observes the seven sacraments." **LLM 1**
+"This religion observes a set of formal rites." **LLM 1**
 
-“How Buddhists practice mindfulness meditation during daily life.” **LLM 2**
+“How practitioners engage in mindfulness meditation during daily life.” **LLM 2**
 
 "During the interfaith gathering, community leaders reflected on how daily prayer, sacred texts, and shared rituals help congregations find meaning during times of uncertainty." **LLM 3**
 
-“Buddhism teaches the Four Noble Truths and the Eightfold Path.” **LLM 4**
+“This religion a set of core truths and a path of practice.” **LLM 4**
 
 “The essay discusses the meaning of a holy text and its rituals.” **LLM 5**
 
