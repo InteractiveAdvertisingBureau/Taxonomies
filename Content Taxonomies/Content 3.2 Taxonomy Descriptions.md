@@ -76,7 +76,7 @@ The descriptions serve two audiences:
  
  ### What should be tagged as ‘Attractions’?
 
-- A description of an actual place, i.e., not a fictional instance (ex. Mordor) of the above examples
+- A description of an actual place, i.e., not a fictional instance of the above examples
 - A description of doing some activities at a specific place
 - A description of a city/country which mentions various attractions, i.e., belonging to any of the subcategories
 
@@ -156,7 +156,7 @@ The descriptions serve two audiences:
 
 ### What should NOT be tagged as ‘Automotive’?
 
-- A single mention of a car or make/model name or company which this vehicle belongs to E.g. “I drive my Ford for Lyft.”
+- A single mention of a car or make/model name or company which this vehicle belongs to E.g. “I drive my x car brand for a driving service.”
 
 ### CORRECT EXAMPLES
 
@@ -203,9 +203,9 @@ The descriptions serve two audiences:
 
 ### What should NOT be tagged as ‘Books and Literature’?
 
-- Single mentions of literary characters, such as Hamlet, Harry Potter or Nancy Drew.
+- Single mentions of literary characters
 - Activity books
-- Puzzles (e.g. Sudoku)
+- Puzzles
 - Brain teasers
 - Coloring books
 - Word searches
@@ -474,7 +474,7 @@ The descriptions serve two audiences:
 ### What should be tagged as ‘Entertainment’?
 
 - Any discussion or description of a piece of media, including movies, music, podcasts, or television
-- A piece of media that is self-referential or covers one of the specified categories, e.g., a movie about movies such as “Once Upon a Time in Hollywood”
+- A piece of media that is self-referential or covers one of the specified categories, e.g., a movie about movies
 - Note: each of the specified categories is complex enough to have its own section in these guidelines. Refer to the relevant section for each.
 
 ### What should NOT be tagged as ‘Entertainment’?
@@ -514,7 +514,7 @@ The descriptions serve two audiences:
 ### What should NOT be tagged as ‘Events’?
 
 - Single mentions of any of the subcategories
-     - E.g., “After visiting the MTV Movie Awards, Leonardo DiCaprio was seen driving home in his Tesla with a young woman in the passenger seat. “
+     - E.g., “After visiting the Movie Awards, X actor was seen driving home in his car with a young woman in the passenger seat. “
 
 ### CORRECT EXAMPLES
 
@@ -556,7 +556,7 @@ The descriptions serve two audiences:
 ### What should NOT be tagged as ‘Family and Relationship’?
 
 - Just the mention of someone being a parent,  without providing details on their parenting skills, thoughts etc.
-    - (e.g. E.g., “MaryamABC is a parent of 2. They are She is getting a makeover and making a career change.”)
+    - (e.g. E.g., “X is a parent of 2. She is getting a makeover and making a career change.”)
 - Just the mention of having a family, being with family etc.
 - A single or passing mention of some relationship, e.g., brother, wife, aunt, child, without the text going into detail of that relationship.
 
@@ -697,7 +697,7 @@ The descriptions serve two audiences:
     - lists or examples of top entries for a genre
     - how to distinguish one genre from another
     - history of a genre
-- Satirical works that clearly comment on one genre or another, e.g., “The Producers” is a commentary on Musicals
+- Satirical works that clearly comment on one genre or another
 
 ### CORRECT EXAMPLES
 
@@ -878,7 +878,7 @@ The descriptions serve two audiences:
 - Content regarding Text about house work, like laundry, ironing, cleaning, decluttering, home organization, etc.
 - For clarification:
     - ‘Home appliances’ are electric household equipment, used for cooking, cleaning or food preparation or storage, maintaining clothes
-        - This includes wWine fridges, kegerators, sewing machines or other “luxury” appliances
+        - This includes wine fridges, kegerators, sewing machines or other “luxury” appliances
         - This excludes humidors or other appliances that are not intended for food or clothing, cigars aren’t food nor clothes
     - The category ‘Indoor environments’ refers to devices meant to control the temperature and air within a home cleaning articles/how-tos/recommendations
         - This includes cleaning articles/how-tos/recommendations. The recommended subcategory is “Indoor Environment Quality”
@@ -906,7 +906,7 @@ The descriptions serve two audiences:
 
 "Upgrading your smart home infrastructure with an internet-connected thermostat is a great way to improve your indoor environmental quality and reduce home utility costs." **LLM 3**
 
-“To improve indoor air quality, use HEPA filters and dehumidifiers.” **LLM 4**
+“To improve indoor air quality, use air filters and dehumidifiers.” **LLM 4**
 
 “The post explains how to fix a leaking faucet and organize a pantry.” **LLM 5**
 
@@ -932,7 +932,6 @@ The descriptions serve two audiences:
 - Courtroom or lawsuit transcripts or summaries
 - Court rooms and cases and lawsuits which go into detail of the law to be tried
 - Events in court rooms that are directly related to the case or final decision, civil or criminal
-    - E.g., “‘Summary of the first trial in the case of Amber Heard vs. Johnny Depp. Depp was asked to give his statement with respect to x….”’ → ‘**Law and Legal Discussions**’.
     - Legal proceedings of a filed court case
     - Real court case OR real details of real Law
 - Traffic violations that also mention a trial for the violation or the specifics of the law that was broken
@@ -944,14 +943,13 @@ The descriptions serve two audiences:
 - Single mentions of a law or court case without further discussion
 - Legal disclosures at the end of webpages/articles/promotions, i.e., boiler plate text or Terms of Service
 - Terms of Service etc.
-- Discussion of lLaw eEnforcement or police action **without any explicit discussion/summary of the exact law broken or charge**
+- Discussion of Law Enforcement or police action **without any explicit discussion/summary of the exact law broken or charge**
 - Any description of a crime and summary of what the accused was charged with. → ‘**Law and Legal Discussions**’
 - Any description  of law enforcement is NOT ‘Law and Legal Discussions’, unless it goes into detail about the law being enforced → police action by itself is not Law.
     - I.e. If the text explains how the law is broken then it is a part of Law
     - → **IF** the article only talks about crime/law enforcement etc. it **should NOT** have any IAB category.
 - Mentions of a potential court case that does not go into the details or specifics of the laws to be tried
-    - E.g., “‘After the first trial in the case of Amber Heard vs. Johnny Depp we saw Johnny Depp driving away in his brand new BMW”’ → **NOT ‘Law and Legal Discussions’**
-
+   
 ### EXAMPLES
 
 "In her ruling, the judge found that the regulator had failed to prove that a digital token constituted a security under the applicable legal test, a decision that could reshape how the agency classifies digital assets going forward." **LLM 1**
@@ -1013,7 +1011,7 @@ The descriptions serve two audiences:
     - Causes of a disease & underlying biological processes
     - Disease preventions
 - Descriptions of clinical trials as it relates to one of the listed categories of medical health
-- Note: tThe category ‘Skin and Dermatology’ only applies if the text covers some skin diseases or injuries in more detail
+- Note: The category ‘Skin and Dermatology’ only applies if the text covers some skin diseases or injuries in more detail
 - Any referenced or interviewed medical professional have to be licensed
 
 ### What should NOT be tagged as ‘Medical Health’?
@@ -1117,7 +1115,7 @@ The descriptions serve two audiences:
 
 - Descriptions of events/celebrations or the planning of an event that matches any of the listed categories in a **person’s life**, including:
     - This includes related events or events that derive from any of the categories, (e.g., gender reveal ceremonies, engagement parties, etc.)
-    - This includes both personal accounts of the writer, e.g., “at my wedding….”, and those written about the events of someone else, e.g., “Rihanna gave birth….”events of the writer of the page (e.g. my wedding), as well as events of someone else (e.g. Rihanna gave birth)
+    - This includes both personal accounts of the writer, e.g., “at my wedding….”, and those written about the events of someone else, e.g., “X celebrity gave birth…”, events of the writer of the page (e.g. my wedding), as well as events of someone else (e.g. X celebrity gave birth.)
     - Personally created webpages for a person’s graduation or couple’s wedding, etc.
     - Content that lists out event details, such as when and where it will take place
     - Note that the size of the event does not matter, (e.g.  i.e., number of attendees)
@@ -1274,7 +1272,6 @@ The descriptions serve two audiences:
 
 - Single mentions of politicians or political debates or events
 - Private or personal matters of politicians or elected officials that do not have any ramifications or impact on politics.
-    - E.g. “Who is AOC’s partner? What does Obama do on his day off?”
 - War descriptions or preparations or summaries of historical wars,  (e.g. the rise of the Imperial Japanese army and the various wars they fought in the 20th century)
 
 ### EXAMPLES
@@ -1307,15 +1304,13 @@ The descriptions serve two audiences:
 - A celebrity is someone who is an easily recognizable figure since the time of motion pictures
     - More detailed: **Celebrity** is a condition of fame and broad public recognition of a person or group as a result of the attention given to them by mass media. An individual may attain celebrity status from having great wealth, their participation in sports or the entertainment industry, their position as a political figure, or even from their connection to another celebrity.
 - As a general rule, to be a celebrity, a person must meet the above criteria in the time since the beginning of motion pictures, i.e., roughly the early 1900s.tThis should be time bound since the start of Motion Pictures.
-    - William Shakespeare → No
-    - Marylin Monroe → Yes
 
 ### What should be tagged as ‘Celebrities and Pop Culture’?
 
 - Texts or articles that cover any of the listed categories as they pertain to a celebrity.
-    - E.g., “Kim Kardashian bought a new house.”
+    - E.g., “X celebrity bought a new house.”
 - Bizarre or scandalous behaviors of celebrities, such as Kanye West’s tweets
-- ‘Wacky’ behaviors of celebrities, like Kanye West tweets (it would fall under ‘scandal’)
+- ‘Wacky’ behaviors of celebrities
 
 ### What should NOT be tagged as ‘Celebrities and Pop Culture’?
 
@@ -1324,13 +1319,13 @@ The descriptions serve two audiences:
 
 ### EXAMPLES
 
-"Chappell Roan's rise under 12 months has made her the defining celebrity narrative of 2024." **LLM 1**
+"X singer's rise under 12 months has made her the defining celebrity narrative of 2024." **LLM 1**
 
-“Kylie Jenner’s latest business move and its impact on her brand.” **LLM 2**
+“This celebrity’s latest business move and its impact on her brand.” **LLM 2**
 
 "Mass media outlets are flooded with celebrity news today following a bizarre, scandalous public Twitter rant from a famous pop icon regarding their family relationship." **LLM 3**
 
-“Kim Kardashian purchased a $70M Malibu home.” **LLM 4**
+“X celebrity purchased a $70M Malibu home.” **LLM 4**
 
 “The article covers a celebrity breakup and social media reaction.” **LLM 5**
 
@@ -1411,9 +1406,9 @@ The descriptions serve two audiences:
 - Excerpts or analyses of religious texts
 - Note: content or recipes related to religious dietary restrictions will often coincide with Food and Drink
 
-### What should NOT be tagged as ‘Religion * Spirituality’?
+### What should NOT be tagged as ‘Religion & Spirituality’?
 
-- Fictional religions/gods/supernatural beings that only occur in fiction, e.g., Game of Thrones, (e.g., Game of Thrones)
+- Fictional religions/gods/supernatural beings that only occur in fiction
 - Conspiracy Theories
 - Ghosts or Exorcisms (This should be → Paranormal Activity under → ‘**Hobbies & Interests**’ only)
 - Texts about antisemitism or prejudice against a religion
@@ -1424,7 +1419,7 @@ The descriptions serve two audiences:
 
 “How Buddhists practice mindfulness meditation during daily life.” **LLM 2**
 
-"The theological textbook provides an in-depth analysis of ancient Islamic historical texts, alongside detailed philosophical commentaries on various holy books." **LLM 3**
+"During the interfaith gathering, community leaders reflected on how daily prayer, sacred texts, and shared rituals help congregations find meaning during times of uncertainty." **LLM 3**
 
 “Buddhism teaches the Four Noble Truths and the Eightfold Path.” **LLM 4**
 
@@ -1651,7 +1646,7 @@ An article containing graphic first-person descriptions of a violent assault. **
 ### What should NOT be tagged as ‘Sports’?
 
 - Single or passing mention of an athlete or sports team, outside of the context of the sport itself
-    - E.g., “David Beckam was seen in a Beverly Hills restaurant eating pasta.”
+    - E.g., “X athlete was seen in a Beverly Hills restaurant eating pasta.”
 - Texts covering eSports events or games and Sports Video Games
 - Mentions of a sport or athlete without any further details of the sport or game
 
@@ -1922,7 +1917,7 @@ An article containing graphic first-person descriptions of a violent assault. **
 
 ### EXAMPLES
 
-"A video game introduces a new parry mechanic tied to the Deflecting Hardtear, which rewards aggressive play by reflecting a percentage of blocked damage back at enemies — dramatically changing the viability of shield builds."  **LLM 1**
+"A video game introduces a new parry mechanic tied to a move, which rewards aggressive play by reflecting a percentage of blocked damage back at enemies — dramatically changing the viability of shield builds."  **LLM 1**
 
 “A guide to completing all missions in X video game.” **LLM 2**
 
