@@ -307,7 +307,7 @@ The descriptions serve two audiences:
 - Descriptions of any of the listed categories
 - Descriptions about finding a job, career trajectory or growth, navigating promotions, etc.
 - Job postings or posts from companies,  or potential employers or summaries or reviews thereof
-- An employer can also be an educational entity or other governmental agencies run entities,such as  like a a High School, a College or post office etc.
+- An employer can also be an educational entity or other governmental agencies run entities, such as a High School, a College or post office etc.
 - Professional biographies, either resumes either (resumes or narratives)
 - DEI&B discussions in the workplace and how it affects the individual
 - Discussions about wWork/life balance as it affects individuals, not the company or workforce as a whole
