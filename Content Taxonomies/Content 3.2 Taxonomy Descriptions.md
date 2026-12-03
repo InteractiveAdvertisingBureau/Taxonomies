@@ -1258,21 +1258,21 @@ The descriptions serve two audiences:
 - Campaigning & Elections, including fundraising for or donations to political parties/candidates
 - This includes fundraising for or donations to political parties/candidates
 - Actions taken by politicians, appointed or non-elected government officials (including monarchs) or political party in the scope of enforcing or modifying government policy
-    - **This excludes** voters, or citizens or celebrities who aren’t officials but members of a political party, e.g., Kid Rock releasing a song that criticizes Joe Biden
-- Controversial issues or scandals involving a political figure which has clear political ramifications or effects or more general issues that are debated politically, e.g., abortion rights, gay marriage, climate change
+    - **This excludes** voters, or citizens or celebrities who aren’t officials but members of a political party
+- Controversial issues or scandals involving a political figure which has clear political ramifications or effects or more general issues that are debated politically
 - or scandals involving a political figure which has clear political ramifications or effects
-    - that are debated politically, e.g. abortion rights, gay marriage, climate change
-- Activist groups with political leanings or politically-oriented community groups, including school clubs or student organizations whose actions are directly related to politics, e.g., Turning Point USA
+    - that are debated politically
+- Activist groups with political leanings or politically-oriented community groups, including school clubs or student organizations whose actions are directly related to politics
 - This includes school clubs as long as their actions are directly related to politics
 - Conventions, rallies or large gatherings to support a candidate or decide the future of a political party or group
-- Personal matters of politicians that have ramifications on the political landscape itself, e.g., Donald Trump’s tax returns, Hunter Biden’s laptop, etc.
-- Note: the above criteria apply to content regarding both current and historic events, e.g., the 1920 and the 2020 US elections
-
+- Personal matters of politicians that have ramifications on the political landscape itself
+- Note: the above criteria apply to content regarding both current and historic events
+  
 ### What should NOT be tagged as ’Politics’?
 
 - Single mentions of politicians or political debates or events
 - Private or personal matters of politicians or elected officials that do not have any ramifications or impact on politics.
-- War descriptions or preparations or summaries of historical wars,  (e.g. the rise of the Imperial Japanese army and the various wars they fought in the 20th century)
+- War descriptions or preparations or summaries of historical wars
 
 ### EXAMPLES
 
