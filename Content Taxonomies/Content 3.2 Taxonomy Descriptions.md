@@ -1323,7 +1323,7 @@ The descriptions serve two audiences:
 
 “This celebrity’s latest business move and its impact on her brand.” **LLM 2**
 
-"Mass media outlets are flooded with celebrity news today following a bizarre, scandalous public Twitter rant from a famous pop icon regarding their family relationship." **LLM 3**
+"Mass media outlets are flooded with celebrity news today following a bizarre, scandalous public social media rant from a famous pop icon regarding their family relationship." **LLM 3**
 
 “X celebrity purchased a $70M Malibu home.” **LLM 4**
 
@@ -1395,10 +1395,9 @@ The descriptions serve two audiences:
 
 - Discussions or texts that cover real-world religions and any of the listed subcategories, including:
     - This also includes a real world religion inside a fictional setting
-    - This includes Real-World forgotten or morobund or not widely practiced religions such as European Paganism, Minoan, Zoroastrianism, faith healers, yogis, etc.
-    - This includes cults,
+    - This includes Real-World forgotten or morobund or not widely practiced religions
     - This includes Faith healers, yogis
-    - Cults and disputed religions, such as ScientologyThis includes disputed religions such as Scientology
+    - This includes Cults and disputed religions,
     - This includes actions taken by members of a religion or liturgical organization
     - This includes articles about atheists
     - This includes excerpts or discussions about holy books
@@ -1488,7 +1487,6 @@ The descriptions serve two audiences:
 ### What should be tagged as Sensitive Topics?
 
 - Content that includes mentions of topics that fall in the specified categories above that are explicit, detailed or presented for shock value
-- Note: please see the Global Alliance for Responsible Media’s (GARM) brand-safety guidelines for further definitions
 
 ### What should be NOT tagged as Sensitive Topics?
 
@@ -1654,7 +1652,7 @@ An article containing graphic first-person descriptions of a violent assault. **
 
 "After going down 3-1 in the series, the home team rallied with back-to-back dominant performances from its star guard, who averaged 38 points over the final three games to force a decisive Game 7." **LLM 1**
 
-“Game analysis of the NBA Finals and player performance stats.” **LLM 2**
+“Game analysis of basketball finals and player performance stats.” **LLM 2**
 
 "The official league stats page updated the player profiles, team standings, and individual tracking metrics for the ongoing college basketball season." **LLM 3**
 
@@ -1789,12 +1787,12 @@ An article containing graphic first-person descriptions of a violent assault. **
     - Documentation for software or code repositories
     - Non-traditional tech items such as specialized divers’ watches, electric coffee machines, moon rovers, etc
     - How to use a specific technology
-- Discussions or texts about a piece of technology or technology company that must include more details about the technology or software, e.g., the history of the Apple II home computer that discusses the hardware in some detail.
+- Discussions or texts about a piece of technology or technology company that must include more details about the technology or software, e.g., the history of the home computer that discusses the hardware in some detail.
 - Discussions or texts about a piece of technology must include more detail about the technology in question
  
 ### What should NOT be tagged as ‘Technology & Computing’?
 
-- Mentions of technology companies,  (including all of FAANG,) without any details or discussion of their technology or software.
+- Mentions of technology companies, without any details or discussion of their technology or software.
 - Engineering fields unrelated to Tech & Computing
 - Boilerplate text like, “please subscribe”, “click here to download”, “this is how to navigate this page (etc)”
 
@@ -1913,7 +1911,7 @@ An article containing graphic first-person descriptions of a violent assault. **
 ### What should NOT be tagged as ‘Video Gaming’?
 
 - Content pages that only lists out stats or technical information of a character/lore/item/player of a video game, without being clear and there is no text making it clear that this is a video game, e.g., a webpage documenting the stats of a basketball player in a basketball video game that does not make it clear it is describing a virtual player
-- Pages where a game can be played, but they are part of another platform (Roll20, forum-based RPG)
+- Pages where a game can be played, but they are part of another platform (forum-based RPG)
 
 ### EXAMPLES
 
